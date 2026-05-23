@@ -1,0 +1,282 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  /* Base Variables */
+  --radius: 0.625rem;
+
+  /* DietFit Theme Colors - Yellow & Black */
+  --cyber-black: #000000;
+  --cyber-dark: #0a0a0a;
+  --cyber-yellow-bright: #FFD700;
+  --cyber-yellow: #F5C518;
+  --cyber-yellow-dark: #B8960F;
+  --cyber-yellow-glow: #FFEA00;
+  --cyber-accent: rgba(255, 215, 0, 0.27);
+
+  /* Background */
+  --background: var(--cyber-dark);
+  --foreground: #f2f2f2;
+
+  /* Card and popover elements */
+  --card: #111111;
+  --card-foreground: #f2f2f2;
+  --popover: #111111;
+  --popover-foreground: #f2f2f2;
+
+  /* Primary - Main yellow */
+  --primary: var(--cyber-yellow-bright);
+  --primary-foreground: var(--cyber-black);
+
+  /* Secondary - Darker yellow */
+  --secondary: var(--cyber-yellow);
+  --secondary-foreground: var(--cyber-black);
+
+  /* Accent - Bright yellow with glow */
+  --accent: var(--cyber-yellow-glow);
+  --accent-foreground: var(--cyber-black);
+
+  /* Muted elements */
+  --muted: #1a1a1a;
+  --muted-foreground: #a0a0a0;
+
+  /* System colors */
+  --destructive: #ef4444;
+  --border: rgba(255, 215, 0, 0.2);
+  --input: rgba(255, 215, 0, 0.2);
+  --ring: var(--cyber-yellow);
+
+  /* Chart colors - yellow/gold theme */
+  --chart-1: var(--cyber-yellow-bright);
+  --chart-2: #FFC107;
+  --chart-3: var(--cyber-yellow);
+  --chart-4: #FFB300;
+  --chart-5: #FF8F00;
+
+  /* Sidebar colors */
+  --sidebar: var(--cyber-dark);
+  --sidebar-foreground: #f2f2f2;
+  --sidebar-primary: var(--cyber-yellow-bright);
+  --sidebar-primary-foreground: var(--cyber-black);
+  --sidebar-accent: var(--cyber-yellow);
+  --sidebar-accent-foreground: var(--cyber-black);
+  --sidebar-border: rgba(255, 215, 0, 0.2);
+  --sidebar-ring: var(--cyber-yellow);
+
+  /* Custom DietFit UI Variables */
+  --cyber-grid-color: rgba(255, 215, 0, 0.04);
+  --cyber-glow-primary: rgba(255, 215, 0, 0.2);
+  --cyber-glow-strong: rgba(255, 215, 0, 0.5);
+  --cyber-line-color: rgba(255, 215, 0, 0.3);
+  --cyber-terminal-bg: rgba(0, 0, 0, 0.8);
+  --cyber-text-bright: #ffffff;
+  --cyber-text-muted: rgba(242, 242, 242, 0.7);
+  --cyber-text-dim: rgba(242, 242, 242, 0.5);
+}
+
+.dark {
+  /* Background */
+  --background: var(--cyber-dark);
+  --foreground: #f2f2f2;
+
+  /* Card and popover elements */
+  --card: #111111;
+  --card-foreground: #f2f2f2;
+  --popover: #111111;
+  --popover-foreground: #f2f2f2;
+
+  /* Primary - Main yellow */
+  --primary: var(--cyber-yellow-bright);
+  --primary-foreground: var(--cyber-black);
+
+  /* Secondary - Darker yellow */
+  --secondary: var(--cyber-yellow);
+  --secondary-foreground: var(--cyber-black);
+
+  /* Accent - Bright yellow with glow */
+  --accent: var(--cyber-yellow-glow);
+  --accent-foreground: var(--cyber-black);
+
+  /* Muted elements */
+  --muted: #1a1a1a;
+  --muted-foreground: #a0a0a0;
+
+  /* System colors */
+  --destructive: #ef4444;
+  --border: rgba(255, 215, 0, 0.2);
+  --input: rgba(255, 215, 0, 0.2);
+  --ring: var(--cyber-yellow);
+
+  /* Chart colors - yellow/gold theme */
+  --chart-1: var(--cyber-yellow-bright);
+  --chart-2: #FFC107;
+  --chart-3: var(--cyber-yellow);
+  --chart-4: #FFB300;
+  --chart-5: #FF8F00;
+
+  /* Sidebar colors */
+  --sidebar: var(--cyber-dark);
+  --sidebar-foreground: #f2f2f2;
+  --sidebar-primary: var(--cyber-yellow-bright);
+  --sidebar-primary-foreground: var(--cyber-black);
+  --sidebar-accent: var(--cyber-yellow);
+  --sidebar-accent-foreground: var(--cyber-black);
+  --sidebar-border: rgba(255, 215, 0, 0.2);
+  --sidebar-ring: var(--cyber-yellow);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  /* https://tailwindcss.com/docs/upgrade-guide#buttons-use-the-default-cursor */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@keyframes scanline {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 100%;
+  }
+}
+
+/* TODO: EXPLAIN THIS BC U PROMISED JUST IN THE FIRST SECTION */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
+
+.animate-slow-spin {
+  animation: slow-spin 12s linear infinite;
+}
+
+@keyframes sound-wave {
+  0% {
+    height: 10%;
+  }
+  50% {
+    height: 100%;
+  }
+  100% {
+    height: 10%;
+  }
+}
+
+.animate-sound-wave {
+  animation: sound-wave 1.2s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+/* 3D floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Golden glow pulse */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.1), 0 0 40px rgba(255, 215, 0, 0.05);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.2), 0 0 60px rgba(255, 215, 0, 0.1);
+  }
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+/* 3D tilt entrance */
+@keyframes tilt-in {
+  from {
+    opacity: 0;
+    transform: perspective(800px) rotateY(-8deg) rotateX(4deg) translateZ(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(800px) rotateY(0deg) rotateX(0deg) translateZ(0px);
+  }
+}
+
+.animate-tilt-in {
+  animation: tilt-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
